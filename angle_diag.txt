@@ -1,0 +1,231 @@
+﻿[19:23:48.577] STATE_INIT pawn=0x5B6061A9000 cs=-1->1 slot=-1 vel=0.0 close=0.0 dist=209.3 ang=77.8 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:48.764] SCHEMA_HOLD_MELEE delta=0x10 state=0x1858 type=0x185C fx=0x1878 strs=1/1/1 votes=2
+[19:23:49.143] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=209.3 ang=77.8 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:49.388] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=209.3 viewAng=77.8 bodyAng=3.6 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:49.388] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=209.3 ang=77.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:50.121] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=276.6 ang=21.3 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:50.379] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=284.3 viewAng=11.3 bodyAng=28.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:50.379] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=284.3 ang=11.3 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:50.405] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:23:50.405] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=97.7 fwd=-40.0
+[19:23:50.410] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=285.0 ang=10.7 sign=-1 reqDeg=108.3 delay=0.0 sharp=30.0
+[19:23:50.870] FAKE_CAM TURN_DONE reason=REACHED turned=107.6 target=108.3 cpd=17.18
+[19:23:50.967] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:23:51.001] FAKE_CAM_STATE st=2->1 ty=2->0 fx=1 heavy=1
+[19:23:51.012] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:23:51.129] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=342.5 ang=130.9 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:51.376] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:23:51.376] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=449.0 viewAng=144.6 bodyAng=2.6 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:51.376] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=449.0 ang=144.6 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:51.687] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:23:52.132] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=337.8 ang=24.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:52.290] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:23:52.290] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=174.7 fwd=134.1
+[19:23:52.352] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=296.3 ang=10.1 sign=-1 reqDeg=108.9 delay=0.0 sharp=30.0
+[19:23:52.376] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=293.9 viewAng=18.9 bodyAng=16.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:52.376] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=293.9 ang=18.9 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:52.799] FAKE_CAM TURN_DONE reason=REACHED turned=108.2 target=108.9 cpd=17.02
+[19:23:52.839] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:23:53.121] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=387.9 ang=127.5 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:53.245] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:23:53.373] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=415.0 viewAng=130.5 bodyAng=12.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:53.373] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=415.0 ang=130.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:53.559] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:23:53.614] FAKE_CAM_STATE st=0->4 ty=2->2 fx=1 heavy=0
+[19:23:53.625] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:23:54.113] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=284.3 ang=15.0 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:54.186] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:23:54.186] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=260.1 fwd=223.8
+[19:23:54.200] FAKE_CAM_STATE st=1->0 ty=0->2 fx=1 heavy=0
+[19:23:54.212] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:23:54.212] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=243.8 fwd=209.8
+[19:23:54.291] FAKE_CAM_STATE st=1->4 ty=0->1 fx=0 heavy=0
+[19:23:54.324] FAKE_CAM_STATE st=4->1 ty=1->0 fx=0 heavy=1
+[19:23:54.324] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=200.9 fwd=172.9
+[19:23:54.336] FAKE_CAM_STATE st=1->4 ty=0->1 fx=0 heavy=0
+[19:23:54.360] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=233.0 viewAng=11.2 bodyAng=7.3 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:54.360] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=233.0 ang=11.2 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:54.806] FAKE_CAM_STATE st=4->0 ty=1->1 fx=0 heavy=0
+[19:23:54.934] FAKE_CAM_STATE st=0->4 ty=1->1 fx=0 heavy=0
+[19:23:54.987] STATE_CHG pawn=0x5B6061A9000 cs=1->2 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:23:54.998] FAKE_CAM_STATE st=4->0 ty=1->1 fx=0 heavy=0
+[19:23:55.108] STATE_CHG pawn=0x5B6061A9000 cs=2->1 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:23:55.300] STATE_CHG pawn=0x5B6061A9000 cs=1->2 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:23:55.681] STATE_CHG pawn=0x5B6061A9000 cs=2->1 slot=6 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:23:56.046] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:56.298] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=214.6 viewAng=9.6 bodyAng=9.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:56.298] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:57.057] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:57.293] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=214.6 viewAng=9.6 bodyAng=9.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:57.293] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:59.060] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=214.6 ang=9.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:23:59.310] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=228.9 viewAng=12.4 bodyAng=9.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:23:59.310] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=228.9 ang=12.4 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:23:59.420] FAKE_CAM_STATE st=0->1 ty=1->0 fx=0 heavy=1
+[19:23:59.420] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=261.7 fwd=-261.7
+[19:23:59.422] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=237.3 ang=12.0 sign=-1 reqDeg=107.0 delay=0.0 sharp=30.0
+[19:23:59.859] FAKE_CAM TURN_DONE reason=REACHED turned=106.1 target=107.0 cpd=17.20
+[19:23:59.987] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:24:00.030] FAKE_CAM_STATE st=2->1 ty=2->0 fx=1 heavy=1
+[19:24:00.041] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:24:00.064] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=351.8 ang=119.8 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:24:00.324] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=477.0 viewAng=140.2 bodyAng=12.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:24:00.324] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=477.0 ang=140.2 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:24:00.405] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:24:00.449] FAKE_CAM_STATE st=4->2 ty=2->2 fx=1 heavy=1
+[19:24:00.459] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:25:32.035] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:32.716] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=485.5 ang=132.4 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:32.994] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=505.5 viewAng=123.9 bodyAng=4.1 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:32.994] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=505.5 ang=123.9 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:33.435] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:25:33.435] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=249.6 fwd=165.5
+[19:25:33.439] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=412.4 ang=14.4 sign=-1 reqDeg=104.6 delay=0.0 sharp=30.0
+[19:25:33.751] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=376.1 ang=106.5 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:33.882] FAKE_CAM TURN_DONE reason=REACHED turned=103.9 target=104.6 cpd=18.13
+[19:25:33.955] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=371.9 viewAng=113.9 bodyAng=15.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:33.955] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=371.9 ang=113.9 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:34.000] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:25:34.407] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:25:34.723] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:34.744] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=462.0 ang=25.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:34.767] FAKE_CAM_STATE st=0->4 ty=2->2 fx=1 heavy=0
+[19:25:34.779] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:34.800] FAKE_CAM_STATE st=0->4 ty=2->2 fx=1 heavy=0
+[19:25:34.811] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:34.993] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=420.9 viewAng=20.6 bodyAng=6.3 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:34.993] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=420.9 ang=20.6 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:35.377] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:25:35.377] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=315.0 fwd=218.1
+[19:25:35.381] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=319.9 ang=10.1 sign=-1 reqDeg=108.9 delay=0.0 sharp=30.0
+[19:25:35.425] FAKE_CAM_STATE st=1->0 ty=0->2 fx=1 heavy=0
+[19:25:35.436] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:25:35.436] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=327.5 fwd=153.6
+[19:25:35.440] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=304.8 ang=27.5 sign=-1 reqDeg=91.5 delay=0.0 sharp=30.0
+[19:25:35.739] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=229.8 ang=107.5 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:35.844] FAKE_CAM TURN_DONE reason=REACHED turned=90.8 target=91.5 cpd=17.07
+[19:25:35.943] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:25:35.976] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=217.4 viewAng=114.2 bodyAng=9.9 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:35.976] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=217.4 ang=114.2 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:36.340] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:25:36.361] FAKE_CAM_STATE st=4->2 ty=2->2 fx=1 heavy=1
+[19:25:36.387] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:25:36.653] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:36.706] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=345.2 ang=66.9 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:36.947] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=295.9 viewAng=42.5 bodyAng=14.1 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:36.947] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=295.9 ang=42.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:37.327] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:25:37.327] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=318.3 fwd=153.9
+[19:25:37.330] FAKE_CAM TURN_START pawn=0x5B6061A9000 dist=183.4 ang=19.0 sign=-1 reqDeg=100.0 delay=0.0 sharp=30.0
+[19:25:37.699] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=134.8 ang=82.6 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:37.791] FAKE_CAM TURN_DONE reason=REACHED turned=99.3 target=100.0 cpd=16.98
+[19:25:37.894] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:25:37.923] FAKE_CAM_STATE st=2->1 ty=2->0 fx=1 heavy=1
+[19:25:37.937] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:25:37.948] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=129.4 viewAng=88.6 bodyAng=24.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:37.948] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=129.4 ang=88.6 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:38.295] FAKE_CAM_STATE st=2->4 ty=2->2 fx=1 heavy=1
+[19:25:38.611] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:38.623] FAKE_CAM_STATE st=0->4 ty=2->2 fx=1 heavy=0
+[19:25:38.633] FAKE_CAM_STATE st=4->0 ty=2->2 fx=1 heavy=0
+[19:25:38.696] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=208.0 ang=48.3 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:38.946] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=167.5 viewAng=21.5 bodyAng=16.9 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:38.946] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=167.5 ang=21.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:39.689] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=21 vel=0.0 close=0.0 dist=235.1 ang=8.3 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:40.047] FAKE_CAM_STATE st=0->1 ty=2->0 fx=0 heavy=1
+[19:25:40.047] FAKE_CAM_HEAVY_ON schema=1 st=1 ty=0 fx=0 chg=1 lng=0 vel=0.0 fwd=0.0
+[19:25:40.617] FAKE_CAM_STATE st=1->2 ty=0->2 fx=1 heavy=1
+[19:25:42.278] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=313.1 viewAng=1.1 bodyAng=3.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:42.278] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=313.1 ang=1.1 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:43.023] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=71.6 ang=4.8 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:43.271] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=84.1 dvel=18.1 close=-83.8 dist=73.1 viewAng=4.8 bodyAng=0.2 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:43.271] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=84.1 close=-83.8 dist=73.1 ang=4.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:44.024] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=197.7 ang=8.2 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:44.267] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=232.6 viewAng=8.9 bodyAng=6.4 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:44.267] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=232.6 ang=8.9 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:45.021] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=274.6 ang=8.1 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:45.264] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=282.8 viewAng=5.7 bodyAng=11.3 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:45.264] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=282.8 ang=5.7 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:46.017] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=4.8 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:46.267] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=270.6 viewAng=4.8 bodyAng=16.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:46.267] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=4.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:47.013] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=0.7 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:47.272] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=270.6 viewAng=1.5 bodyAng=16.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:47.272] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=1.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:48.017] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=1.5 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:48.271] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=270.6 viewAng=8.5 bodyAng=16.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:48.271] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=8.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:49.023] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=270.6 ang=3.4 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:49.605] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=21->6 vel=0.0 dvel=0.0 close=0.0 dist=292.9 viewAng=3.2 bodyAng=19.1 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:49.605] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=6 vel=0.0 close=0.0 dist=292.9 ang=3.2 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:50.343] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=213.2 ang=5.4 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:54.093] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=241.0 viewAng=11.5 bodyAng=30.9 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:25:54.093] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=241.0 ang=11.5 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:25:54.850] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=446.5 ang=116.3 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:25:59.341] EDGE_ACCEPT HeavyCombatState pawn=0x5B6061A9000 dist=249.9 cs=1 slot=-1 vel=0.0 viewAng=7.7/62.0 src=vm_live | bodyAng=35.6 ntwAng=35.6(yaw=-92.3) absAng=35.6(p=0.0,y=-92.3,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=150.6deg;
+  EYE_AREA: +0x1118[p=4.4,y=267.9,r=0.0]=35.5deg; +0x1130[p=4.4,y=267.9,r=0.0]=35.5deg; +0x113C[p=4.4,y=267.9,r=0.0]=35.5deg;
+[19:25:59.341] EDGE_ACCEPT Light pawn=0x5B6061A9000 dist=249.9 cs=1 slot=-1 vel=0.0 viewAng=7.7/46.5 src=vm_live | bodyAng=35.6 ntwAng=35.6(yaw=-92.3) absAng=35.6(p=0.0,y=-92.3,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=150.6deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=150.6deg;
+  EYE_AREA: +0x1118[p=4.4,y=267.9,r=0.0]=35.5deg; +0x1130[p=4.4,y=267.9,r=0.0]=35.5deg; +0x113C[p=4.4,y=267.9,r=0.0]=35.5deg;
+[19:25:59.341] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=249.9 viewAng=7.7 bodyAng=35.6 lightEn=1 heavy=0 dash=0 latch=0 mod=0 res=QUEUED
+[19:25:59.341] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=249.9 ang=7.7 lunge=0 sig=1 allow=1 latch=0 mod=0
+[19:25:59.376] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=249.9 ang=7.7 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:03.120] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=246.4 viewAng=9.0 bodyAng=43.7 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:03.120] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=246.4 ang=9.0 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:03.863] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=246.4 ang=9.0 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:07.600] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=246.4 viewAng=9.0 bodyAng=43.7 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:07.600] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=246.4 ang=9.0 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:08.344] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=246.4 ang=9.0 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:12.108] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=246.4 viewAng=13.8 bodyAng=43.7 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:12.108] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=246.4 ang=13.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:12.855] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=417.5 ang=149.1 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:16.591] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=193.8 viewAng=12.7 bodyAng=55.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:16.591] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=193.8 ang=12.7 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:17.348] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=193.8 ang=12.7 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:21.104] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=232.3 viewAng=15.3 bodyAng=58.0 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:21.104] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=232.3 ang=15.3 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:21.850] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=365.8 ang=155.7 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:25.600] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=217.4 viewAng=11.9 bodyAng=92.3 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:25.600] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=217.4 ang=11.9 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:26.349] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=219.0 ang=118.9 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:30.102] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=7->-1 vel=155.0 dvel=0.0 close=-102.3 dist=76.9 viewAng=70.8 bodyAng=50.2 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:30.102] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=155.0 close=-102.3 dist=76.9 ang=70.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:30.844] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=242.1 ang=103.5 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:34.595] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=72.8 viewAng=51.8 bodyAng=54.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:34.595] STATE_CHG pawn=0x5B6061A9000 cs=0->1 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=51.8 lunge=0 sig=1 allow=0 latch=0 mod=1
+[19:26:34.610] STATE_CHG pawn=0x5B6061A9000 cs=1->2 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=58.8 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:26:34.921] STATE_CHG pawn=0x5B6061A9000 cs=2->3 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=101.1 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:26:35.231] STATE_CHG pawn=0x5B6061A9000 cs=3->2 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=93.9 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:26:35.348] STATE_CHG pawn=0x5B6061A9000 cs=2->1 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=93.2 lunge=0 sig=0 allow=0 latch=0 mod=1
+[19:26:35.683] STATE_CHG pawn=0x5B6061A9000 cs=1->0 slot=-1 vel=0.0 close=0.0 dist=72.8 ang=93.2 lunge=0 sig=0 allow=0 latch=0 mod=0
+[19:26:39.425] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=75.5 viewAng=28.7 bodyAng=139.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:44.454] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=68.7 viewAng=65.3 bodyAng=135.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:48.820] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=68.7 viewAng=56.7 bodyAng=135.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:53.326] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=68.7 viewAng=58.0 bodyAng=135.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:26:57.831] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=68.7 viewAng=58.0 bodyAng=135.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:02.334] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=68.7 viewAng=58.0 bodyAng=135.8 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:06.827] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=26->-1 vel=94.5 dvel=0.0 close=-91.7 dist=175.3 viewAng=13.9 bodyAng=174.2 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:15.827] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=6->-1 vel=0.0 dvel=0.0 close=0.0 dist=254.6 viewAng=137.7 bodyAng=108.4 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:20.319] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=254.6 viewAng=137.7 bodyAng=108.4 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:24.831] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=254.6 viewAng=137.7 bodyAng=108.4 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:27:33.824] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=254.6 viewAng=137.7 bodyAng=108.4 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:31:54.826] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=226.6 viewAng=83.6 bodyAng=113.5 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:31:59.305] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=622.8 viewAng=12.9 bodyAng=17.6 lightEn=1 heavy=0 dash=0 latch=0 mod=1 res=MOD_BLOCKED
+[19:32:04.130] EDGE_ACCEPT HeavyCombatState pawn=0x5B6061A9000 dist=159.9 cs=1 slot=-1 vel=0.0 viewAng=1.0/62.0 src=vm_live | bodyAng=2.7 ntwAng=2.7(yaw=-92.3) absAng=2.7(p=0.0,y=-92.3,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=176.4deg;
+  EYE_AREA: +0x1118[p=4.9,y=267.7,r=0.0]=2.7deg; +0x1130[p=4.4,y=267.9,r=0.0]=2.6deg; +0x113C[p=4.9,y=267.7,r=0.0]=2.7deg;
+[19:32:04.130] EDGE_ACCEPT Light pawn=0x5B6061A9000 dist=159.9 cs=1 slot=-1 vel=0.0 viewAng=1.0/46.5 src=vm_live | bodyAng=2.7 ntwAng=2.7(yaw=-92.3) absAng=2.7(p=0.0,y=-92.3,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=176.4deg;
+  EYE_AREA: +0x1118[p=4.9,y=267.7,r=0.0]=2.7deg; +0x1130[p=4.4,y=267.9,r=0.0]=2.6deg; +0x113C[p=4.9,y=267.7,r=0.0]=2.7deg;
+[19:32:04.130] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=159.9 viewAng=1.0 bodyAng=2.7 lightEn=1 heavy=0 dash=0 latch=0 mod=0 res=QUEUED
+[19:32:04.176] PRESS Light pawn=0x5B6061A9000 dist=159.9 cs=1 slot=-1 vel=0.0 tti=0.0ms lead=41.8ms extra=41.8ms viewAng=1.0/46.5 src=vm_live | bodyAng=2.7 ntwAng=2.7(yaw=-92.3) absAng=2.7(p=0.0,y=-92.3,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=176.4deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=176.4deg;
+  EYE_AREA: +0x1118[p=4.9,y=267.7,r=0.0]=2.7deg; +0x1130[p=4.4,y=267.9,r=0.0]=2.6deg; +0x113C[p=4.9,y=267.7,r=0.0]=2.7deg;
+[19:32:13.991] EDGE_BODY_AWAY HeavyCombatState pawn=0x5B6061A9000 dist=494.7 cs=1 slot=-1 vel=0.0 viewAng=41.9/62.0 src=vm_live | bodyAng=112.1 ntwAng=112.1(yaw=95.1) absAng=112.1(p=0.0,y=95.1,r=0.0) refVelAng=-
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=111.0deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=111.0deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=111.0deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=111.0deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=111.0deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=111.0deg;
+  EYE_AREA: +0x1118[p=4.9,y=94.9,r=0.0]=112.0deg; +0x1130[p=4.4,y=267.9,r=0.0]=75.1deg; +0x113C[p=4.9,y=94.9,r=0.0]=112.0deg;
+[19:32:13.991] LIGHT_EDGE pawn=0x5B6061A9000 cs=0->1 slot=-1->-1 vel=0.0 dvel=0.0 close=0.0 dist=494.7 viewAng=41.9 bodyAng=112.1 lightEn=1 heavy=0 dash=0 latch=0 mod=0 res=OUT_OF_RANGE
+[19:32:14.369] EDGE_OUT_OF_CONE HeavyLunge pawn=0x5B6061A9000 dist=440.5 cs=1 slot=6 vel=467.9 viewAng=62.8/62.0 src=vm_live | bodyAng=91.1 ntwAng=91.1(yaw=95.1) absAng=91.1(p=0.0,y=95.1,r=0.0) refVelAng=91.2
+  VO_CAND: VO+0x4(0xA8C)[p=0.0,y=94.0,r=0.0]=90.1deg; VO+0x1C(0xAA4)[p=0.0,y=94.0,r=0.0]=90.1deg; VO+0x34(0xABC)[p=0.0,y=94.0,r=0.0]=90.1deg; VO+0x4C(0xAD4)[p=0.0,y=94.0,r=0.0]=90.1deg; VO+0x5C(0xAE4)[p=0.0,y=94.0,r=0.0]=90.1deg; VO+0x74(0xAFC)[p=0.0,y=94.0,r=0.0]=90.1deg;
+  EYE_AREA: +0x1118[p=4.9,y=94.9,r=0.0]=91.0deg; +0x1130[p=4.4,y=267.9,r=0.0]=96.0deg; +0x113C[p=4.9,y=94.9,r=0.0]=91.0deg;

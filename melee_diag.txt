@@ -1,0 +1,65 @@
+﻿UTC=2026-12-07T19:00:22.9179852Z
+entityListPtr=0x33C54634000 chunkArray=0x33C54634010 stride=0x70 validChunks=15 totalEntities=476
+localPawn=0x33D2A9D1400 localController=0x33CC65FBC00 EnemyMeleeFound=1 TotalMeleeFound=1 TotalParryFound=1
+validIdentities=476 validDesignerPtrs=416 nonEmptyNames=416
+--- Matched Entities (melee/parry/punch/ability/weapon, max 80) ---
+ent=0x33D0173A000 name="citadel_ability_zip_line" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33CBEA1DC00 name="ability_punkgoat_tether" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D00C42000 name="ability_punkgoat_blasted" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D0178A000 name="ability_punkgoat_goatflip" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33CBEA18800 name="citadel_ability_melee_parry" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33909800 name="citadel_ability_sprint" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=128
+ent=0x33CBEA16C00 name="citadel_ability_punkgoat_primaryweapon" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D01758000 name="ability_punkgoat_ult" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D2A351000 name="citadel_ability_hold_melee" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33CA9FAD000 name="citadel_ability_slide" owner=0x33CC63F4000 isOwn=False blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33908000 name="citadel_ability_dash" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33906800 name="citadel_ability_zipline_boost" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33905000 name="citadel_ability_slide" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D2A352C00 name="citadel_ability_jump" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33903800 name="citadel_ability_climb_rope" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D33902000 name="citadel_ability_mantle" owner=0x33D2A9D1400 isOwn=True blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33D4445C000 name="citadel_ability_slide" owner=0x33CC63F5C00 isOwn=False blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33CAFFF2000 name="citadel_ability_slide" owner=0x33CC63F7800 isOwn=False blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+ent=0x33C9612A800 name="citadel_ability_slide" owner=0x33CC63F9400 isOwn=False blk=True 748=0 749=0 74A=1 778=0 77C=0 780=0 144C=0
+--- Sample Designer Names (max 40) ---
+worldent
+citadel_player_controller
+citadel_ability_zip_line
+ability_punkgoat_tether
+ability_punkgoat_blasted
+env_combined_light_probe_volume
+zip_line_node
+prop_dynamic
+citadel_passthrough_fake_wall
+ability_punkgoat_goatflip
+citadel_ability_melee_parry
+citadel_ability_sprint
+env_fog_controller
+post_processing_volume
+citadel_shop_prop_dynamic
+trigger_item_shop
+citadel_tunnel_trigger
+citadel_ability_punkgoat_primaryweapon
+trigger_passthrough_fake_wall
+player
+citadel_gamerules
+light_environment
+env_sky
+env_volumetric_fog_controller
+npc_boss_tier2
+point_clientui_world_panel
+citadel_trigger_hideout_teleport
+citadel_herotest_orbspawner
+info_particle_system
+trigger_catapult
+ability_punkgoat_ult
+destroyable_building
+npc_boss_tier3
+citadel_minimap_boundary
+npc_trooper
+citadel_ability_hold_melee
+citadel_ability_slide
+baseanimgraph
+citadel_ability_dash
+citadel_ability_zipline_boost
