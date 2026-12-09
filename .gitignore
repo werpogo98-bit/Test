@@ -1,0 +1,22 @@
+# --- дубликаты: каждая .cs/.cfg/.cache уже лежит рядом в виде .txt ---
+*.cs.txt
+overlay.cs.txt
+overlay.cfg.txt
+offsets.cache.txt
+
+# --- диагностические дампы (не нужны в репозитории) ---
+angle_diag.txt
+melee_diag.txt
+pawn_diff.txt
+
+# --- артефакты сборки .NET/C# ---
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+
+# --- локальные настройки/кэш ---
+.vs/
+*.user
+*.suo
